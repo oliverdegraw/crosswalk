@@ -6,7 +6,7 @@ export function getStripe(): Stripe {
   if (!instance) {
     const key = process.env.STRIPE_SECRET_KEY;
     if (!key) throw new Error("Missing STRIPE_SECRET_KEY");
-    instance = new Stripe(key, { apiVersion: "2025-02-24.acacia" });
+    instance = new Stripe(key);
   }
   return instance;
 }
