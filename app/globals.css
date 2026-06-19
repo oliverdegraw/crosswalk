@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* ── Crosswalk design tokens ─────────────────────────────────────────────── */
+:root {
+  --ink:        #16242F;
+  --ink-soft:   #46555F;
+  --paper:      #F0F2EF;
+  --panel:      #FBFCFA;
+  --line:       #C8D1CA;
+  --stamp-red:  #A8352A;
+  --od-green:   #46603C;
+  --highlight:  rgba(231, 210, 84, 0.5);
+}
+
+@theme inline {
+  --color-ink:       var(--ink);
+  --color-ink-soft:  var(--ink-soft);
+  --color-paper:     var(--paper);
+  --color-panel:     var(--panel);
+  --color-line:      var(--line);
+  --color-stamp:     var(--stamp-red);
+  --color-od:        var(--od-green);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: ui-serif, Georgia, serif;
+}

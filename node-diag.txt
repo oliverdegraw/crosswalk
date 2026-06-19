@@ -1,0 +1,33 @@
+Diagnosing Node.js location... 
+ 
+PATH: 
+C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Users\Oliver\AppData\Local\Microsoft\WindowsApps;C:\Users\Oliver\AppData\Roaming\npm 
+ 
+WHERE node: 
+C:\Program Files\nodejs\node.exe
+ 
+WHERE npm: 
+C:\Program Files\nodejs\npm
+C:\Program Files\nodejs\npm.cmd
+ 
+Checking common locations: 
+Found: C:\Program Files\nodejs 
+ Volume in drive C has no label.
+ Volume Serial Number is C6FC-E720
+
+ Directory of C:\Users\Oliver\AppData\Roaming
+
+File Not Found
+ Volume in drive C has no label.
+ Volume Serial Number is C6FC-E720
+
+ Directory of C:\Users\Oliver\AppData\Local
+
+File Not Found
+ Volume in drive C has no label.
+ Volume Serial Number is C6FC-E720
+
+ Directory of C:\
+
+File Not Found
+Done. 
