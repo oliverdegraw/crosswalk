@@ -3,9 +3,6 @@ import { getStripe } from "@/lib/stripe";
 import { createServiceClient } from "@/lib/supabase";
 import type Stripe from "stripe";
 
-// Disable body parsing — Stripe needs the raw body for signature verification
-export const config = { api: { bodyParser: false } };
-
 async function getRawBody(req: NextRequest): Promise<Buffer> {
   const chunks: Uint8Array[] = [];
   const reader = req.body?.getReader();
