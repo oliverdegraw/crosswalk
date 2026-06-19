@@ -34,3 +34,13 @@ next-env.d.ts
 
 # logs
 dev-run.log
+
+# OpenNext
+.open-next
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+
+!.env.example
